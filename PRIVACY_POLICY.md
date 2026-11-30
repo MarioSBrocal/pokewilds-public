@@ -1,6 +1,6 @@
 # PokéWilds Privacy Policy
 
-**Last updated:** November 26, 2026
+**Last updated:** November 30, 2026
 
 This Privacy Policy explains what information PokéWilds collects when you use it on Discord, why it is collected, who can see it, how long it is kept, and the rights you have over it. It applies to everyone who uses PokéWilds and should be read together with the [Terms of Service](TERMS_OF_SERVICE.md).
 
@@ -20,7 +20,7 @@ Nothing is stored about you until you register with the `/start` command. From t
 
 -   **Your account:** your Discord user ID, which links your profile to your Discord account.
 -   **Your trainer:** your trainer name (your Discord display name or username by default, or a name you type, up to 32 characters) and the trainer appearance you choose (boy or girl).
--   **Your game progress:** your party, bag and TMs, Pokédollars and Battle Points, Pokédex, daily and catch streaks, saved battle teams, Badge Case color, starter, a paused `/wilds` run, `/journey` progress, and your ranked rating and record of wins, losses and draws.
+-   **Your game progress:** your party, bag and TMs, candy, Pokédollars and Battle Points, Pokédex, daily and catch streaks, saved battle teams, Badge Case color, starter, the upgrades bought for your Satchel, PC and Bag, a paused `/wilds` run, `/journey` progress, and your ranked rating and record of wins, losses and draws.
 -   **Your opponents of the day:** the Discord user IDs of the players you defeated on the most recent day you won a battle against another player, so that Battle Points are awarded only for the first win against each player per day.
 -   **Your Pokémon:** every Pokémon you own, with the nickname you give it (if any), its stats and battle records, and its origin: the Discord user ID of its original trainer, the ID of the Discord channel where it was obtained, the date and time it was obtained, and the Discord user IDs of its earlier owners if it has been traded.
 
@@ -62,7 +62,7 @@ Under the General Data Protection Regulation (GDPR) and similar laws, we process
 
 ## 6. How long we keep your information
 
--   **Your profile, progress and Pokémon:** for as long as your profile exists, until you ask for it to be deleted (see [Your rights](#7-your-rights)). If PokéWilds shuts down permanently, the stored information will be deleted.
+-   **Your profile, progress and Pokémon:** for as long as your profile exists, until you ask for it to be deleted (see [Your rights](#7-your-rights)). A Pokémon you release is deleted at once. If PokéWilds shuts down permanently, the stored information will be deleted.
 -   **Your opponents of the day:** only for the most recent day you won a battle against another player; it is replaced the next time you win on a new day.
 -   **Temporary information:** until the screen, run or battle ends, or until the bot restarts.
 -   **Technical logs:** until they are overwritten by newer entries; their total size is limited.
