@@ -1,6 +1,6 @@
 # PokéWilds Terms of Service
 
-**Last updated:** November 26, 2026
+**Last updated:** December 5, 2026
 
 These Terms of Service ("Terms") govern your use of PokéWilds, a Pokémon-themed game bot for Discord operated by the Discord user **dragice** ("the owner", "we", "us"). By inviting PokéWilds to a server or using any of its commands, you agree to these Terms and to the [Privacy Policy](PRIVACY_POLICY.md). If you do not agree, do not use PokéWilds.
 
@@ -10,7 +10,7 @@ To use PokéWilds, you must follow Discord's [Terms of Service](https://discord.
 
 ## 2. Using PokéWilds
 
--   PokéWilds is free to use. Using it is a privilege, not a right, and it can be limited, suspended or revoked as described in [Enforcement](#7-enforcement).
+-   PokéWilds is free to play. Optional subscription tiers give perks, as described in [Subscription tiers](#9-subscription-tiers). Using PokéWilds is a privilege, not a right, and it can be limited, suspended or revoked as described in [Enforcement](#7-enforcement).
 -   You can use PokéWilds in any Discord server where it is present, and invite it to servers where you have the "Manage Server" permission.
 -   PokéWilds needs certain permissions to work. If they are not granted when it is invited, or are removed later, some features may not work.
 
@@ -47,7 +47,7 @@ If you find a bug or see someone breaking these Terms, report it in the PokéWil
 
 -   **Actions.** If you break these Terms, or Discord's Terms of Service or Community Guidelines, we may take action, depending on how serious it is: a warning, the removal of Pokémon, items, currencies or progress gained unfairly, a reset of your profile, or a temporary or permanent ban from PokéWilds and from the PokéWilds Official Server. Actions may apply to every account involved.
 -   **Ban evasion.** Getting around a ban is prohibited, whether by using another account or by having others play or post for you. It results in a permanent ban for every account involved.
--   **Appeals.** If you believe an action was a mistake, you can contact the owner (see [Contact](#13-contact)).
+-   **Appeals.** If you believe an action was a mistake, you can contact the owner (see [Contact](#14-contact)).
 
 ## 8. The game and your progress
 
@@ -56,26 +56,36 @@ If you find a bug or see someone breaking these Terms, report it in the PokéWil
 -   **Interruptions.** A restart of the bot ends the `/wilds` runs and battles in progress, and progress may also be lost because of bugs or technical failures. We try to avoid this, but we do not guarantee compensation for anything lost.
 -   **Availability.** PokéWilds is provided "as is" and "as available". We do not guarantee that it will always be online or free of errors, and we may suspend or discontinue it at any time.
 
-## 9. Intellectual property and affiliation
+## 9. Subscription tiers
+
+-   **Bought through Discord.** The subscription tiers (Common, Uncommon, Rare, Epic, Legendary and Mythical) are monthly subscriptions sold and billed by Discord, under Discord's own terms. Discord handles the payment, the renewals, the cancellation and any refund, which you ask Discord for under its own policy. We never see your payment details.
+-   **What a tier gives.** Each tier's perks are listed in `/perks`, and a higher tier has every perk of the ones under it. They last while the subscription is active, and its monthly reward is paid once per billing period, with your first command in it.
+-   **When a tier ends.** Its perks stop. What you have past a limit the tier raised stays yours, but you can't add more until you are back under it, and the battle teams saved past your limit can't be loaded until the tier comes back. The highest tier you held stays on your profile, and the Donor role in the PokéWilds Official Server stays too.
+-   **Refunds.** A refund ends the tier like any other end. The rewards it already gave are not taken back.
+-   **The Server Booster tier.** It comes with boosting the PokéWilds Official Server through Discord, and ends when the boost ends. A tier the owner gives you, for a gift or a test, is not a purchase.
+-   **No real-world value.** A tier's perks and rewards are part of the game, under [The game and your progress](#8-the-game-and-your-progress): they have no real-world value and are never exchanged for money.
+-   **Changes and enforcement.** The tiers and their perks may change, as the rest of the game; significant changes will be announced in the PokéWilds Official Server. If your access is suspended or ended under [Enforcement](#7-enforcement), you also lose your tier's perks for that time: cancel the subscription through Discord to stop its renewals.
+
+## 10. Intellectual property and affiliation
 
 -   PokéWilds is an independent fan project. It is not produced, endorsed, sponsored or supported by, or affiliated with, Nintendo, The Pokémon Company, GAME FREAK or Creatures. Pokémon and all related names, characters, images and designs belong to their respective owners: © Nintendo, Creatures Inc., GAME FREAK inc. and The Pokémon Company.
 -   PokéWilds is not affiliated with, endorsed by or created by Discord Inc. Discord and its related marks belong to Discord Inc.
 
-## 10. Liability
+## 11. Liability
 
 -   You are responsible for how you use PokéWilds and for your dealings with other players. The owner is not responsible for other users' actions, including breaches of these Terms.
 -   To the fullest extent permitted by law, the owner is not liable for any indirect or consequential loss, or for the loss of in-game progress, Pokémon, items or currencies, arising from your use of PokéWilds or from its being unavailable.
 -   Nothing in these Terms limits any rights you have under the laws of your country that cannot be limited by agreement.
 
-## 11. Changes to these Terms
+## 12. Changes to these Terms
 
 We may update these Terms. The "Last updated" date at the top shows when they last changed. Significant changes will be announced in the PokéWilds Official Server at least 7 days before they take effect. If you do not agree with them, you can stop using PokéWilds and remove it from the servers you manage within that time. Continuing to use PokéWilds after the changes take effect means you accept them.
 
-## 12. Ending your use
+## 13. Ending your use
 
 You can stop using PokéWilds at any time and ask for your profile to be deleted, as described in the [Privacy Policy](PRIVACY_POLICY.md). We may suspend or end your access as described in [Enforcement](#7-enforcement), or discontinue PokéWilds entirely.
 
-## 13. Contact
+## 14. Contact
 
 If you have any question about these Terms, you can contact the owner on Discord:
 
