@@ -1,6 +1,6 @@
 # PokéWilds Privacy Policy
 
-**Last updated:** December 5, 2026
+**Last updated:** December 6, 2026
 
 This Privacy Policy explains what information PokéWilds collects when you use it on Discord, why it is collected, who can see it, how long it is kept, and the rights you have over it. It applies to everyone who uses PokéWilds and should be read together with the [Terms of Service](TERMS_OF_SERVICE.md).
 
@@ -12,7 +12,7 @@ PokéWilds is an independent, Pokémon-themed game bot for Discord. It is develo
 
 ### 2.1 What Discord sends with each interaction
 
-PokéWilds does not read the messages sent in your servers or direct messages, your servers' member lists, or your online status. It only receives the interactions you start with it: the slash commands you use, and the buttons, menus and forms you use on its messages. Discord sends each interaction with your Discord user ID, username and display name, the IDs of the channel and server where it was used, and your active PokéWilds subscriptions (which tier, and when it ends). When it is used in the PokéWilds Official Server, it also comes with your roles there and whether you boost that server. PokéWilds uses this information to answer you, and only stores what is listed below.
+PokéWilds does not read the messages sent in your servers or direct messages, your servers' member lists, or your online status. It only receives the interactions you start with it: the slash commands you use, and the buttons, menus and forms you use on its messages. Discord sends each interaction with your Discord user ID, username and display name, the IDs of the channel and server where it was used, your active PokéWilds subscriptions (which tier, and when it ends), and your Deluxe Ticket purchases not yet in your bag. When it is used in the PokéWilds Official Server, it also comes with your roles there and whether you boost that server. PokéWilds uses this information to answer you, and only stores what is listed below.
 
 ### 2.2 What is stored when you create a profile
 
@@ -23,13 +23,15 @@ Nothing is stored about you until you register with the `/start` command. From t
 -   **Your game progress:** your party, bag and TMs, candy, Pokédollars and Battle Points, Pokédex, daily and catch streaks, saved battle teams, Badge Case color, starter, the upgrades bought for your Satchel, PC and Bag, a paused `/wilds` run, `/journey` progress, your ranked rating and record of wins, losses and draws, the date you started, the partner Pokémon you pick for your profile, and statistics of what you do in the game (such as your runs, battles, raids, catches, Eggs, trades, sandwiches, and the Pokédollars and Battle Points you earn and spend).
 -   **Your opponents of the day:** the Discord user IDs of the players you defeated on the most recent day you won a battle against another player, so that Battle Points are awarded only for the first win against each player per day.
 -   **Your subscription tiers:** the tier you subscribe to on Discord and when its subscription ends, a tier the owner gave you and its start and end, since when you boost the PokéWilds Official Server, the highest tier you ever held, whether you ever bought one, and the monthly period whose reward was paid.
+-   **Your Wilds Pass:** each month's points, level and claimed prizes and whether it is Deluxe, until that month's prizes are all given; the IDs of the Deluxe Ticket purchases already put in your bag (the last 20), so none is given twice; and a notice waiting for your next command, such as a gift's, with its giver's trainer name.
 -   **Your Pokémon:** every Pokémon you own, with the nickname you give it (if any), its stats and battle records, and its origin: the Discord user ID of its original trainer, the ID of the Discord channel where it was obtained, the date and time it was obtained, and the Discord user IDs of its earlier owners if it has been traded.
 
-### 2.3 What PokéWilds asks Discord about subscriptions and boosts
+### 2.3 What PokéWilds asks Discord about subscriptions, purchases and boosts
 
-To give each player the tier they have, even when they don't use a command, PokéWilds asks Discord:
+To give each player the tier they have and the Deluxe Tickets they buy, even when they don't use a command, PokéWilds asks Discord:
 
 -   every 10 minutes, for the list of its active subscriptions: who holds which tier, and when it ends;
+-   when a Deluxe Ticket is bought, and every 10 minutes, for the Deluxe Ticket purchases: who bought one, which PokéWilds marks as used on Discord once the ticket is in their bag;
 -   when a monthly reward may be due, for your subscription's billing period and whether it renews;
 -   for your membership of the PokéWilds Official Server: whether you are in it and since when you boost it;
 -   for the boost announcements in the Official Server's system channel: only each message's type, author and ID, never its text.
@@ -44,7 +46,7 @@ PokéWilds keeps technical logs to detect and fix problems. They record which co
 
 ### 2.6 What we never collect
 
-PokéWilds never collects the content of your messages, your email address, your IP address, your real-world location, your contacts, or any payment information: subscriptions are bought and paid through Discord, which never shares your payment details with us.
+PokéWilds never collects the content of your messages, your email address, your IP address, your real-world location, your contacts, or any payment information: subscriptions and Deluxe Tickets are bought and paid through Discord, which never shares your payment details with us.
 
 ## 3. How we use your information
 
@@ -53,6 +55,7 @@ Your information is used only to run PokéWilds:
 -   to create your profile and keep your game progress;
 -   to show your trainer and Pokémon, and to run trades, battles, matchmaking and the ranked ladder between players;
 -   to give you your subscription tier's perks, its roles in the PokéWilds Official Server and its monthly reward;
+-   to run your Wilds Pass: its points, its prizes and the Deluxe Tickets you buy or are given;
 -   to award rewards correctly and keep the game fair, including detecting cheating and enforcing the [Terms of Service](TERMS_OF_SERVICE.md);
 -   to find and fix problems and keep the bot running reliably.
 
@@ -62,13 +65,13 @@ Your information is never sold or rented, never used for advertising, and never 
 
 Under the General Data Protection Regulation (GDPR) and similar laws, we process your information on these grounds:
 
--   **Performance of a contract:** to provide the game you ask for when you use PokéWilds, as described in the [Terms of Service](TERMS_OF_SERVICE.md): your profile, progress, Pokémon, trades and battles, and the perks of the tier you subscribe to.
+-   **Performance of a contract:** to provide the game you ask for when you use PokéWilds, as described in the [Terms of Service](TERMS_OF_SERVICE.md): your profile, progress, Pokémon, trades and battles, and the perks of the tier you subscribe to and of the Deluxe Tickets you buy.
 -   **Legitimate interests:** to keep the game fair and secure (such as the record of opponents of the day and the technical logs) and to keep it working. These interests do not override your rights: you can object at any time (see [Your rights](#7-your-rights)).
 
 ## 5. Who can see your information
 
--   **Other players:** your trainer name and Pokémon (with their nicknames) are shown to the players you trade or battle with, and your trainer appears to other players on the shared `/wilds` map. If you play ranked battles and reach the top of the ranked ladder, your trainer name, rating and record are shown on it. Any player can open your profile with `/profile`: your trainer name, Discord avatar, start date, Pokédex, Pokémon count, `/journey` badges, ranked tier, rating and record, streaks, the highest subscription tier you held, partner Pokémon (with its nickname) and statistics. While you have a subscription tier, its emoji shows before your trainer name on your profile and on the ranked ladder, and in the PokéWilds Official Server its members can see your Supporter, tier and Donor roles. Most of the bot's replies are posted in the channel where you used a command, so anyone who can see that channel can see them, as with any other Discord message.
--   **Discord:** every interaction passes through Discord, which handles it under its own [Privacy Policy](https://discord.com/privacy). Discord also sells and bills the subscriptions, under its own terms.
+-   **Other players:** your trainer name and Pokémon (with their nicknames) are shown to the players you trade or battle with, and your trainer appears to other players on the shared `/wilds` map. If you play ranked battles and reach the top of the ranked ladder, your trainer name, rating and record are shown on it. Any player can open your profile with `/profile`: your trainer name, Discord avatar, start date, Pokédex, Pokémon count, `/journey` badges, ranked tier, rating and record, streaks, the highest subscription tier you held, partner Pokémon (with its nickname) and statistics. While you have a subscription tier, its emoji shows before your trainer name on your profile and on the ranked ladder, and in the PokéWilds Official Server its members can see your Supporter, tier and Donor roles. If you give a Deluxe Ticket to another player, they see your trainer name in its notice. Most of the bot's replies are posted in the channel where you used a command (`/pass view` too), so anyone who can see that channel can see them, as with any other Discord message.
+-   **Discord:** every interaction passes through Discord, which handles it under its own [Privacy Policy](https://discord.com/privacy). Discord also sells and bills the subscriptions and the Deluxe Tickets, under its own terms.
 -   **No one else:** your information is stored in a private database that runs on the same server as the bot, protected by authentication and not reachable from the internet. It is not shared with any other person or company, except where the law requires it.
 
 ## 6. How long we keep your information
