@@ -1,6 +1,6 @@
 # PokéWilds Terms of Service
 
-**Last updated:** December 6, 2026
+**Last updated:** December 8, 2026
 
 These Terms of Service ("Terms") govern your use of PokéWilds, a Pokémon-themed game bot for Discord operated by the Discord user **dragice** ("the owner", "we", "us"). By inviting PokéWilds to a server or using any of its commands, you agree to these Terms and to the [Privacy Policy](PRIVACY_POLICY.md). If you do not agree, do not use PokéWilds.
 
@@ -46,6 +46,7 @@ If you find a bug or see someone breaking these Terms, report it in the PokéWil
 ## 7. Enforcement
 
 -   **Actions.** If you break these Terms, or Discord's Terms of Service or Community Guidelines, we may take action, depending on how serious it is: a warning, the removal of Pokémon, items, currencies or progress gained unfairly, a reset of your profile, or a temporary or permanent ban from PokéWilds and from the PokéWilds Official Server. Actions may apply to every account involved.
+-   **Bans.** A ban applies to your Discord account: while it lasts, you can't use PokéWilds, and deleting or resetting your profile doesn't end it.
 -   **Ban evasion.** Getting around a ban is prohibited, whether by using another account or by having others play or post for you. It results in a permanent ban for every account involved.
 -   **Appeals.** If you believe an action was a mistake, you can contact the owner (see [Contact](#15-contact)).
 
