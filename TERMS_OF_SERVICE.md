@@ -10,7 +10,7 @@ To use PokéWilds, you must follow Discord's [Terms of Service](https://discord.
 
 ## 2. Using PokéWilds
 
--   PokéWilds is free to play. Optional subscription tiers give perks, as described in [Subscription tiers](#9-subscription-tiers), and an optional Deluxe Ticket opens the Wilds Pass Deluxe, as described in [The Wilds Pass](#10-the-wilds-pass). Using PokéWilds is a privilege, not a right, and it can be limited, suspended or revoked as described in [Enforcement](#7-enforcement).
+-   PokéWilds is free to play. Optional subscription tiers give perks, as described in [Subscription tiers](#9-subscription-tiers); an optional Deluxe Ticket opens the Wilds Pass Deluxe, as described in [The Wilds Pass](#10-the-wilds-pass); and optional Raid Passes give more raids, as described in [Raid Passes](#11-raid-passes). Using PokéWilds is a privilege, not a right, and it can be limited, suspended or revoked as described in [Enforcement](#7-enforcement).
 -   You can use PokéWilds in any Discord server where it is present, and invite it to servers where you have the "Manage Server" permission.
 -   PokéWilds needs certain permissions to work. If they are not granted when it is invited, or are removed later, some features may not work.
 
@@ -48,7 +48,7 @@ If you find a bug or see someone breaking these Terms, report it in the PokéWil
 -   **Actions.** If you break these Terms, or Discord's Terms of Service or Community Guidelines, we may take action, depending on how serious it is: a warning, the removal of Pokémon, items, currencies or progress gained unfairly, a reset of your profile, or a temporary or permanent ban from PokéWilds and from the PokéWilds Official Server. Actions may apply to every account involved.
 -   **Bans.** A ban applies to your Discord account: while it lasts, you can't use PokéWilds, and deleting or resetting your profile doesn't end it.
 -   **Ban evasion.** Getting around a ban is prohibited, whether by using another account or by having others play or post for you. It results in a permanent ban for every account involved.
--   **Appeals.** If you believe an action was a mistake, you can contact the owner (see [Contact](#15-contact)).
+-   **Appeals.** If you believe an action was a mistake, you can contact the owner (see [Contact](#16-contact)).
 
 ## 8. The game and your progress
 
@@ -77,26 +77,34 @@ If you find a bug or see someone breaking these Terms, report it in the PokéWil
 -   **No real-world value.** The Deluxe Ticket and the pass's prizes are part of the game, under [The game and your progress](#8-the-game-and-your-progress): they have no real-world value, and a ticket can't be traded or sold, only used.
 -   **Changes and enforcement.** The pass's levels, points and prizes may change from one month to the next, as the rest of the game. If your access is suspended or ended under [Enforcement](#7-enforcement), you also lose the pass for that time.
 
-## 11. Intellectual property and affiliation
+## 11. Raid Passes
+
+-   **Raid Passes.** Raid Passes are sold by three, a one-time purchase sold and billed by Discord, under Discord's own terms. Discord handles the payment and any refund, which you ask Discord for under its own policy. We never see your payment details.
+-   **Using them.** Bought Raid Passes go to your bag, with the ones the Wilds Pass gives, and wait there. Once the day's free Raid Passes are used, one is spent each time a raid you're in starts with no pass covering it, without asking. A pass spent covers that raid while it's up, won or lost, and is used up.
+-   **Refunds.** A refund takes back nothing already given: the Raid Passes stay yours, used or not, and so does what the raids gave.
+-   **No real-world value.** Raid Passes are part of the game, under [The game and your progress](#8-the-game-and-your-progress): they have no real-world value, and they can't be traded, given or sold, only used.
+-   **Changes and enforcement.** The raids and what they give may change, as the rest of the game. If your access is suspended or ended under [Enforcement](#7-enforcement), you can't use your Raid Passes for that time.
+
+## 12. Intellectual property and affiliation
 
 -   PokéWilds is an independent fan project. It is not produced, endorsed, sponsored or supported by, or affiliated with, Nintendo, The Pokémon Company, GAME FREAK or Creatures. Pokémon and all related names, characters, images and designs belong to their respective owners: © Nintendo, Creatures Inc., GAME FREAK inc. and The Pokémon Company.
 -   PokéWilds is not affiliated with, endorsed by or created by Discord Inc. Discord and its related marks belong to Discord Inc.
 
-## 12. Liability
+## 13. Liability
 
 -   You are responsible for how you use PokéWilds and for your dealings with other players. The owner is not responsible for other users' actions, including breaches of these Terms.
 -   To the fullest extent permitted by law, the owner is not liable for any indirect or consequential loss, or for the loss of in-game progress, Pokémon, items or currencies, arising from your use of PokéWilds or from its being unavailable.
 -   Nothing in these Terms limits any rights you have under the laws of your country that cannot be limited by agreement.
 
-## 13. Changes to these Terms
+## 14. Changes to these Terms
 
 We may update these Terms. The "Last updated" date at the top shows when they last changed. Significant changes will be announced in the PokéWilds Official Server at least 7 days before they take effect. If you do not agree with them, you can stop using PokéWilds and remove it from the servers you manage within that time. Continuing to use PokéWilds after the changes take effect means you accept them.
 
-## 14. Ending your use
+## 15. Ending your use
 
 You can stop using PokéWilds at any time and ask for your profile to be deleted, as described in the [Privacy Policy](PRIVACY_POLICY.md). We may suspend or end your access as described in [Enforcement](#7-enforcement), or discontinue PokéWilds entirely.
 
-## 15. Contact
+## 16. Contact
 
 If you have any question about these Terms, you can contact the owner on Discord:
 
