@@ -1,6 +1,6 @@
 # PokéWilds Privacy Policy
 
-**Last updated:** December 6, 2026
+**Last updated:** December 8, 2026
 
 This Privacy Policy explains what information PokéWilds collects when you use it on Discord, why it is collected, who can see it, how long it is kept, and the rights you have over it. It applies to everyone who uses PokéWilds and should be read together with the [Terms of Service](TERMS_OF_SERVICE.md).
 
@@ -25,6 +25,7 @@ Nothing is stored about you until you register with the `/start` command. From t
 -   **Your subscription tiers:** the tier you subscribe to on Discord and when its subscription ends, a tier the owner gave you and its start and end, since when you boost the PokéWilds Official Server, the highest tier you ever held, whether you ever bought one, and the monthly period whose reward was paid.
 -   **Your Wilds Pass:** each month's points, level and claimed prizes and whether it is Deluxe, until that month's prizes are all given; the IDs of the Deluxe Ticket purchases already put in your bag (the last 20), so none is given twice; and a notice waiting for your next command, such as a gift's, with its giver's trainer name.
 -   **Your Pokémon:** every Pokémon you own, with the nickname you give it (if any), its stats and battle records, and its origin: the Discord user ID of its original trainer, the ID of the Discord channel where it was obtained, the date and time it was obtained, and the Discord user IDs of its earlier owners if it has been traded.
+-   **Your trades:** a record of each trade, and of each snag (when a player who wins a battle against you in `/wilds` takes your unsecured catches and Battle Points): the Discord user IDs of the two players, the date and time, and the Pokémon (with their level, IVs and held item) and Battle Points each one gave.
 
 ### 2.3 What PokéWilds asks Discord about subscriptions, purchases and boosts
 
@@ -66,7 +67,7 @@ Your information is never sold or rented, never used for advertising, and never 
 Under the General Data Protection Regulation (GDPR) and similar laws, we process your information on these grounds:
 
 -   **Performance of a contract:** to provide the game you ask for when you use PokéWilds, as described in the [Terms of Service](TERMS_OF_SERVICE.md): your profile, progress, Pokémon, trades and battles, and the perks of the tier you subscribe to and of the Deluxe Tickets you buy.
--   **Legitimate interests:** to keep the game fair and secure (such as the record of opponents of the day and the technical logs) and to keep it working. These interests do not override your rights: you can object at any time (see [Your rights](#7-your-rights)).
+-   **Legitimate interests:** to keep the game fair and secure (such as the record of opponents of the day, the record of trades and the technical logs) and to keep it working. These interests do not override your rights: you can object at any time (see [Your rights](#7-your-rights)).
 
 ## 5. Who can see your information
 
@@ -79,6 +80,7 @@ Under the General Data Protection Regulation (GDPR) and similar laws, we process
 -   **Your profile, progress and Pokémon:** for as long as your profile exists, until you ask for it to be deleted (see [Your rights](#7-your-rights)). A Pokémon you release is deleted at once. If PokéWilds shuts down permanently, the stored information will be deleted.
 -   **Your subscription tiers:** with your profile. A subscription's tier and end are replaced when they change; the highest tier you held stays for as long as your profile exists.
 -   **Your opponents of the day:** only for the most recent day you won a battle against another player; it is replaced the next time you win on a new day.
+-   **Your trades:** one year after each trade or snag; then its record is deleted automatically.
 -   **Temporary information:** until the screen, run or battle ends, or until the bot restarts.
 -   **Technical logs:** until they are overwritten by newer entries; their total size is limited.
 
@@ -97,7 +99,7 @@ If you are in the EEA, the UK or Switzerland, these are your rights under the GD
 
 To make a request, contact the owner as described in [Contact](#12-contact). We may ask you to confirm the request from the Discord account it concerns, so that no one else can make it for you. We will answer within one month.
 
-**What deleting your profile does:** your profile, your progress and every Pokémon you own are permanently deleted. Your Discord user ID is also removed from other players' information: the Pokémon you traded to other players stay with them, but no longer show you as their original trainer or earlier owner. Deletion cannot be undone, but you can start again at any time with `/start`.
+**What deleting your profile does:** your profile, your progress and every Pokémon you own are permanently deleted. Your Discord user ID is also removed from other players' information: the Pokémon you traded to other players stay with them, but no longer show you as their original trainer or earlier owner, and the records of your trades and snags keep what each player gave, but no longer show who you were. Deletion cannot be undone, but you can start again at any time with `/start`.
 
 ## 8. Children
 
