@@ -108,5 +108,5 @@ You can stop using PokéWilds at any time and ask for your profile to be deleted
 
 If you have any question about these Terms, you can contact the owner on Discord:
 
--   in the **PokéWilds Official Server**, the bot's support server; or
+-   in the **[PokéWilds Official Server](https://discord.gg/vjuDehmYbs)**, the bot's support server; or
 -   by direct message to **dragice**.

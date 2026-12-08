@@ -123,5 +123,5 @@ We may update this Policy, for example when PokéWilds stores new information. T
 
 For any question about this Policy or your information, including the requests in [Your rights](#7-your-rights), you can contact the owner on Discord:
 
--   in the **PokéWilds Official Server**, the bot's support server; or
+-   in the **[PokéWilds Official Server](https://discord.gg/vjuDehmYbs)**, the bot's support server; or
 -   by direct message to **dragice**.
